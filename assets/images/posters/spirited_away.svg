@@ -1,0 +1,15 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 297" role="img" aria-labelledby="title">
+  <title>Spirited Away poster</title>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#88d7de" />
+      <stop offset="100%" stop-color="#1e4f63" />
+    </linearGradient>
+  </defs>
+  <rect width="210" height="297" rx="18" fill="url(#sky)" />
+  <circle cx="150" cy="62" r="26" fill="#fff1c7" />
+  <path d="M34 205c24-47 48-70 71-70s47 23 71 70z" fill="#f8d78c" opacity="0.9" />
+  <path d="M0 237c33-18 70-27 111-27 39 0 72 7 99 20v67H0z" fill="#113341" />
+  <text x="22" y="54" fill="#fff7d8" font-family="Georgia, serif" font-size="17">SPIRITED AWAY</text>
+  <text x="22" y="266" fill="#fff1c7" font-family="Arial, sans-serif" font-size="11">ANIMATION</text>
+</svg>

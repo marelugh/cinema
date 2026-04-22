@@ -1,0 +1,9 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 297" role="img" aria-labelledby="title">
+  <title>Green Book poster</title>
+  <rect width="210" height="297" rx="18" fill="#0f5f49" />
+  <rect x="24" y="36" width="162" height="162" rx="16" fill="#f3f1df" />
+  <path d="M44 182c27-15 53-22 78-22 25 0 51 7 78 22v14H44z" fill="#e2d1a3" />
+  <text x="36" y="92" fill="#0f5f49" font-family="Georgia, serif" font-size="20">GREEN</text>
+  <text x="36" y="118" fill="#0f5f49" font-family="Georgia, serif" font-size="20">BOOK</text>
+  <text x="28" y="248" fill="#f3f1df" font-family="Arial, sans-serif" font-size="11">ROAD DRAMA</text>
+</svg>

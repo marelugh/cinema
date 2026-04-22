@@ -1,0 +1,10 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 297" role="img" aria-labelledby="title">
+  <title>Sherlock Holmes poster</title>
+  <rect width="210" height="297" rx="18" fill="#2c3436" />
+  <circle cx="92" cy="122" r="42" fill="none" stroke="#d7c29a" stroke-width="10" />
+  <path d="M123 153l28 28" stroke="#d7c29a" stroke-width="10" stroke-linecap="round" />
+  <path d="M0 238c30-16 67-24 112-24 40 0 73 6 98 18v65H0z" fill="#171c1d" />
+  <text x="24" y="58" fill="#efe1be" font-family="Georgia, serif" font-size="18">SHERLOCK</text>
+  <text x="24" y="84" fill="#efe1be" font-family="Georgia, serif" font-size="18">HOLMES</text>
+  <text x="24" y="268" fill="#d7c29a" font-family="Arial, sans-serif" font-size="11">DETECTIVE</text>
+</svg>
